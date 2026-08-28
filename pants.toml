@@ -23,4 +23,11 @@ requirements = [
     "//:setuptoolsreqs"
 ]
 
-
+[pex-cli]
+version = "v2.101.1"
+known_versions = [
+    "v2.101.1|macos_x86_64|1fc9c277152e450ab5de2728eac6130b2433d8e94c491d9eaeeae63433a25c15|5314994",
+    "v2.101.1|macos_arm64|1fc9c277152e450ab5de2728eac6130b2433d8e94c491d9eaeeae63433a25c15|5314994",
+    "v2.101.1|linux_x86_64|1fc9c277152e450ab5de2728eac6130b2433d8e94c491d9eaeeae63433a25c15|5314994",
+    "v2.101.1|linux_arm64|1fc9c277152e450ab5de2728eac6130b2433d8e94c491d9eaeeae63433a25c15|5314994"
+]
